@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="images/fastapi-logo.png" alt="FastAPI Logo" width="200">
+  <img src="images/fastapi-logo.png" alt="FastAPI Logo" width="400">
 </p>
